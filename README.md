@@ -1,3 +1,5 @@
+> Take-home assignment for 1Fi (Sep 2026). Time-boxed; assumptions and what I'd do with more time are below.
+
 # 1Fi Marketplace
 
 1Fi is an Indian fintech app built around Loans Against Mutual Funds: instead of selling
